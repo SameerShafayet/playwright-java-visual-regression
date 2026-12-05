@@ -1,0 +1,33 @@
+# Gradle & Java build artifacts
+.gradle/
+build/
+target/
+out/
+bin/
+
+# IDE configurations
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# Keep baseline images tracked in Git
+!src/test/resources/baselines/**
+
+# Allure reporting artifacts
+allure-results/
+allure-report/
