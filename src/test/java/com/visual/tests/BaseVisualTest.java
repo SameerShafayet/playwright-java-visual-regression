@@ -1,5 +1,7 @@
 package com.visual.tests;
 
+import com.microsoft.playwright.Browser;
+import com.microsoft.playwright.BrowserContext;
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.visual.driver.PlaywrightFactory;
@@ -23,6 +25,14 @@ public abstract class BaseVisualTest {
 
     protected Page page() {
         return PlaywrightFactory.getPage();
+    }
+
+    protected BrowserContext context() {
+        return PlaywrightFactory.getContext();
+    }
+
+    protected Browser browser() {
+        return PlaywrightFactory.getBrowser();
     }
 
     protected void navigate(String url) {
